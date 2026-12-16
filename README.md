@@ -1,6 +1,3 @@
-# Akhil_Soni
-M.Tech AI &amp; ML student at BIT Mesra | Project Trainee @ Tata Communications | Aspiring AI Engineer exploring LLMs, RAG, AI Agents, Machine Learning &amp; Python.
-
 # Hey there! 👋 I'm Akhil Soni
 
 ### 🚀 Aspiring AI Engineer | M.Tech AI & ML | Building Intelligent Systems
