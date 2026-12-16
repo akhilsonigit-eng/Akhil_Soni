@@ -137,7 +137,7 @@ I'm continuously learning, experimenting, and building projects to bridge the ga
 
 I'm open to connecting with AI engineers, developers, researchers, and people building interesting AI products.
 
-- 💼 [LinkedIn](www.linkedin.com/in/akhil-soni-a83909290)
+- 💼 [LinkedIn](https://www.linkedin.com/in/akhil-soni-a83909290/)
 - 🐙 [GitHub](https://github.com/akhilsonigit-eng)
 - 📧 Email: Akhilsoni150@gmail.com
 
